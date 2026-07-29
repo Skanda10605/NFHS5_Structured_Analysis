@@ -1,0 +1,6 @@
+cluster_kmeans,cluster_label
+0,Lean/Underweight Low Cardiometabolic Burden
+1,High Cardiometabolic Burden
+2,Blood-Pressure-Dominant Profile
+3,Adiposity-Dominant Profile
+4,Low-Haemoglobin-Dominant Profile
